@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airé - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="aire-dashboard-body">
+
+    <nav class="navbar">
+        <div class="nav-links">
+            <span class="welcome-text">Welcome back, User</span>
+            <a href="login.html" class="logout-btn">Logout</a>
+        </div>
+    </nav>
+
+    <div class="dashboard-wrapper">
+        <main class="content-container">
+            
+            <div class="header-image">
+                <img src="butterfly-icon.png" alt="Airé Logo" class="butterfly">
+            </div>
+
+            <section class="emotion-card">
+                <h1>How are you feeling today?</h1>
+                <p class="instruction-text">Select an emotion that best describes your current state</p>
+
+                <div class="emotions-row">
+                    <div class="emotion-button" onclick="location.href='chat.html'">
+                        <div class="circle-icon">(๑•̀ •́)و</div>
+                        <p>Very Unhappy</p>
+                    </div>
+                    <div class="emotion-button" onclick="location.href='chat.html'">
+                        <div class="circle-icon">(◡ _ ◡。)</div>
+                        <p>Unhappy</p>
+                    </div>
+                    <div class="emotion-button" onclick="location.href='chat.html'">
+                        <div class="circle-icon">(• _ •)</div>
+                        <p>Neutral</p>
+                    </div>
+                    <div class="emotion-button" onclick="location.href='chat.html'">
+                        <div class="circle-icon">(˶ᵔ ᵕ ᵔ˶)</div>
+                        <p>Happy</p>
+                    </div>
+                    <div class="emotion-button" onclick="location.href='chat.html'">
+                        <div class="circle-icon">(˶^ ᵕ ^˶)</div>
+                        <p>Very Happy</p>
+                    </div>
+                </div>
+
+                <div class="footer-prompt">
+                    <p>Express your emotion</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

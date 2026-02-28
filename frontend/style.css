@@ -1,0 +1,1601 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Poppins:wght@300;400;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #e9e1e5;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: #4c7a60;
+}
+
+.nav-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-btn {
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.nav-btn.outline {
+    border: 1.5px solid #4c7a60;
+    color: #4c7a60;
+}
+
+.nav-btn.outline:hover {
+    background-color: #4c7a60;
+    color: white;
+}
+
+.nav-btn.filled {
+    background-color: #4c7a60;
+    color: white;
+}
+
+.nav-btn.filled:hover {
+    opacity: 0.85;
+}
+
+/* ================= HOME PAGE ================= */
+
+/* --- GLOBAL FIXES --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #2d3e26;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #fff;
+    border-bottom: 1px solid #eee; /* Light separator */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo img {
+    height: 40px; /* Force size so it doesn't break layout if missing */
+    width: auto;
+    object-fit: contain;
+}
+
+.logo span {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #5b7352; /* The theme green */
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #666;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #5b7352;
+}
+
+/* The Sign In Button */
+.nav-btn {
+    background-color: #a8b5a2; /* Sage green */
+    color: white !important;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+.nav-btn:hover {
+    background-color: #8e9c88;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    height: 85vh;
+    /* nature mountain background */
+    background: linear-gradient(rgba(255,255,255,0.1), rgba(255,255,255,0.1)), 
+                url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80') no-repeat center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 40px 8%;
+}
+
+.hero-top-content { text-align: center; }
+.hero-top-content h1 { font-size: 3.5rem; margin-bottom: 10px; }
+
+.hero-bottom-left { max-width: 550px; }
+.hero-bottom-left h2 { font-size: 3.5rem; line-height: 1.1; margin-bottom: 25px; }
+
+.cta-btn {
+    background: #5b7352;
+    color: white;
+    padding: 18px 35px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: 700;
+    display: inline-block;
+}
+
+/* --- ONLY FEATURES SECTION FIX --- */
+.features-section {
+    padding: 80px 8%;
+    background: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers the button exactly */
+    gap: 50px; /* Creates space between the cards and the button */
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Forces the 3 cards in a row */
+    gap: 30px;
+    width: 100%;
+}
+
+.feature-card {
+    background: white;
+    padding: 40px;
+    border-radius: 40px;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1); /* The deep shadow from your template */
+    text-align: center;
+}
+
+.explore-btn {
+    background: #5b7352;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 30px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+/* --- ABOUT SECTION ONLY --- */
+.about-section {
+    background-color: #a8b5a2 !important; /* THE SAGE GREEN BACKGROUND */
+    padding: 100px 8%;
+    text-align: center;
+    width: 100%;
+}
+
+/* The label 'ABOUT' at the top */
+.about-section .section-label {
+    color: #2d3e26;
+    letter-spacing: 4px;
+    font-weight: 800;
+    margin-bottom: 50px;
+    display: block;
+}
+
+.about-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Space between cards */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-card {
+    background-color: #ffffff !important; /* PURE WHITE CARDS */
+    padding: 40px;
+    border-radius: 40px; /* Pill/Rounded style */
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    flex: 1; /* Makes all three cards the same width */
+    text-align: left;
+}
+
+.about-card h3 {
+    color: #2d3e26;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.about-card p {
+    color: #444;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Mobile Fix: Stack cards on small screens */
+@media (max-width: 900px) {
+    .about-container {
+        flex-direction: column;
+    }
+}
+
+/* --- AUTH PAGES --- */
+body.auth-page {
+    background: #a8b5a2 !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* =========================================
+   AUTH PAGES STYLE (Signup & Login)
+   ========================================= */
+body.auth-page {
+    background-color: #a8b5a2 !important;
+    display: flex; align-items: center; justify-content: center;
+    height: 100vh;
+}
+
+.auth-page .auth-card {
+    background-color: #e0e4de; padding: 50px; border-radius: 40px;
+    width: 100%; max-width: 650px; text-align: center;
+    box-shadow: 20px 20px 60px rgba(0,0,0,0.1);
+}
+
+.auth-page .login-slim { max-width: 480px; }
+.auth-page .auth-tabs { display: flex; justify-content: center; gap: 20px; margin-bottom: 30px; }
+.auth-page .tab { text-decoration: none; color: #888; font-weight: 600; }
+.auth-page .tab.active { color: #5b7352; border-bottom: 3px solid #5b7352; }
+
+/* Form Grids */
+.auth-page .auth-form { display: grid; gap: 15px; }
+.auth-page .signup-grid { grid-template-columns: 1fr 1fr; }
+.auth-page .login-single { grid-template-columns: 1fr; }
+.auth-page .field { text-align: left; }
+.auth-page .field.full { grid-column: span 2; }
+.auth-page label { display: block; font-size: 0.8rem; font-weight: 700; margin-bottom: 5px; }
+.auth-page input { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; background: #f0f0f0; }
+
+.auth-page .btn-auth { 
+    grid-column: span 2; background: #5b7352; color: white; border: none; 
+    padding: 16px; border-radius: 12px; font-weight: 700; cursor: pointer; 
+}
+
+/* Features */
+.features-section {
+    padding: 60px 5%;
+    text-align: center;
+    background: #fff;
+}
+
+.section-title {
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    font-size: 0.9rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+.card h4 { margin-bottom: 15px; }
+
+.btn-secondary {
+    background: var(--primary-green);
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* About Section */
+.about-section {
+    background-color: var(--light-green);
+    padding: 60px 5%;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.about-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    display: flex;
+    gap: 30px;
+}
+
+.about-card.privacy {
+    flex-direction: column;
+    gap: 15px;
+}
+
+.about-col { flex: 1; }
+
+.about-card h4 { margin-bottom: 15px; }
+
+ul {
+    list-style: none;
+    text-align: left;
+}
+
+li { margin-bottom: 8px; font-size: 0.9rem; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .about-card { flex-direction: column; }
+    .hero-cta-box { text-align: center; margin: 40px auto; }
+}
+
+/* ================= AUTH PAGES (SIGNUP & LOGIN) ================= */
+
+/* =========================================
+   AUTH PAGES (Signup & Login) 
+   ========================================= */
+
+/* Only applies when body has the .auth-page class */
+body.auth-page {
+    background-color: #a8b5a2 !important; /* Sage green background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* The Central Card */
+.auth-page .auth-card {
+    background-color: #e0e4de; /* Off-white gray */
+    padding: 40px 50px;
+    border-radius: 40px;
+    width: 100%;
+    max-width: 650px; /* Signup width */
+    box-shadow: 20px 20px 60px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* Slimmer card for Login */
+.auth-page .login-slim {
+    max-width: 480px;
+}
+
+/* Tabs: Register / Login */
+.auth-page .auth-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.auth-page .tab {
+    text-decoration: none;
+    color: #999;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding-bottom: 5px;
+}
+
+.auth-page .tab.active {
+    color: #5b7352;
+    border-bottom: 3px solid #5b7352;
+}
+
+/* Form Grid Logic */
+.auth-page .auth-form {
+    display: grid;
+    gap: 15px;
+}
+
+.auth-page .signup-grid {
+    grid-template-columns: 1fr 1fr; /* 2 columns for signup */
+}
+
+.auth-page .login-single {
+    grid-template-columns: 1fr; /* 1 column for login */
+}
+
+.auth-page .field {
+    text-align: left;
+}
+
+.auth-page .field.full {
+    grid-column: span 2;
+}
+
+.auth-page label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.auth-page input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f0f0f0;
+}
+
+/* Buttons and Links */
+.auth-page .btn-auth {
+    grid-column: span 2;
+    background-color: #5b7352;
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.auth-page .login-single .btn-auth {
+    grid-column: span 1;
+}
+
+.auth-page .forgot-link {
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+.auth-page .forgot-link a, 
+.auth-page .auth-footer {
+    color: #5b7352;
+    font-size: 0.85rem;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.auth-page .auth-footer {
+    display: block;
+    margin-top: 20px;
+}
+
+/* Mobile Fix */
+@media (max-width: 600px) {
+    .auth-page .signup-grid { grid-template-columns: 1fr; }
+    .auth-page .field.full { grid-column: span 1; }
+    .auth-page .btn-auth { grid-column: span 1; }
+}
+
+/* --- SHARED AUTH STYLES --- */
+/* --- THE RESET --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    background-color: #a8b5a2; /* That Sage Green */
+    font-family: 'Inter', sans-serif;
+}
+
+/* --- THE END-TO-END NAVBAR --- */
+.navbar {
+    position: fixed;      /* Locks it to the top */
+    top: 0;
+    left: 0;
+    width: 100%;         /* Forces it edge-to-edge */
+    height: 80px;
+    background-color: #ffffff; /* SOLID WHITE - This fixes the transparency */
+    display: flex;
+    justify-content: center;
+    z-index: 1000;       /* Makes sure it sits ABOVE the green background */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-content {
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    height: 45px;
+}
+
+.logo span {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #5b7352;
+}
+
+/* --- CENTERED CARD SECTION --- */
+.auth-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding-top: 80px; /* Prevents the navbar from covering the card */
+}
+
+.auth-card {
+    background: #f1f3f0;
+    padding: 60px 40px;
+    border-radius: 50px;
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+.auth-card h1 {
+    color: #2d3e26;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.auth-card p {
+    color: #444;
+    margin-bottom: 40px;
+}
+
+/* --- FORM & BUTTON --- */
+.input-group {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2d3e26;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+}
+
+.btn-primary {
+    width: 100%;
+    background-color: #5b7352;
+    color: white;
+    border: none;
+    padding: 18px;
+    border-radius: 40px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.auth-footer {
+    margin-top: 25px;
+}
+
+.auth-footer a {
+    color: #5b7352;
+    text-decoration: none;
+    font-weight: 600;
+}
+/* --- DASHBOARD NAV & PROFILE --- */
+/* --- RESET & GLOBALS --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Force the background to match your template exactly */
+body.dashboard-body {
+    background-color: #a8b5a2; 
+    min-height: 100vh;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo { display: flex; align-items: center; gap: 10px; }
+.logo img { height: 35px; }
+.logo span { font-size: 1.6rem; font-weight: 700; color: #5b7352; }
+
+.nav-links { display: flex; align-items: center; gap: 25px; }
+.nav-links a { text-decoration: none; color: #666; font-weight: 500; }
+.nav-links a.active { color: #2d3e26; border-bottom: 2px solid #5b7352; }
+
+.user-profile { display: flex; align-items: center; gap: 10px; margin-left: 20px; }
+.profile-circle {
+    width: 35px; height: 35px; background: #5b7352; color: white;
+    border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700;
+}
+
+/* --- GRID LAYOUT --- */
+.dashboard-container {
+    padding: 40px 8%;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); /* Flexible 6-column grid */
+    grid-gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* CARD BASICS */
+.dash-card {
+    background: white;
+    border-radius: 45px; /* Heavy rounding like your template */
+    padding: 30px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Top Row Sizing */
+.card-main { grid-column: span 4; }
+.card-affirmation { grid-column: span 2; }
+
+/* Bottom Row Sizing */
+.card-small { grid-column: span 2; }
+
+/* --- CARD CONTENT STYLES --- */
+.card-inner { display: flex; gap: 25px; align-items: center; }
+.card-image-box img { 
+    width: 180px; 
+    border-radius: 30px; 
+}
+
+.card-text h3 { color: #2d3e26; font-size: 1.4rem; margin-bottom: 10px; }
+.card-text p { color: #666; margin-bottom: 20px; }
+
+.btn-green {
+    background: #5b7352; color: white; border: none;
+    padding: 12px 35px; border-radius: 20px; font-weight: 700; cursor: pointer;
+}
+
+.affirmation-content h3 { font-size: 1.1rem; color: #2d3e26; margin-bottom: 15px; }
+.quote-box { background: #f9f9f9; padding: 20px; border-radius: 25px; position: relative; }
+.mini-img { width: 50px; position: absolute; bottom: 10px; right: 10px; }
+
+.emoji-row { font-size: 1.8rem; margin: 20px 0; display: flex; justify-content: space-around; }
+.mood-center { text-align: center; }
+.btn-grey { background: #e8ede7; color: #5b7352; border: none; padding: 10px 25px; border-radius: 20px; font-weight: 700; }
+
+.tools-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 15px; }
+.tool-btn {
+    background: #5b7352; color: white; border: none; padding: 12px 5px;
+    border-radius: 12px; font-size: 0.75rem; font-weight: 600; cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 10px) {
+    .card-main, .card-affirmation, .card-small { grid-column: span 6; }
+}
+
+/* --- UNIVERSAL RESET --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body.dashboard-bg {
+    background-color: #a8b5a2; /* The solid Sage Green */
+    min-height: 100vh;
+}
+
+/* --- NAVBAR (FIXED & SOLID) --- */
+.navbar {
+    width: 100%;
+    height: 80px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    padding: 0 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img { height: 40px; }
+.logo span { font-size: 1.8rem; font-weight: 700; color: #5b7352; }
+
+/* --- PROFILE LAYOUT --- */
+.profile-container {
+    padding: 40px 5%;
+}
+
+.page-title {
+    color: #2d3e26;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* --- THE WHITE BUBBLE CARDS --- */
+.profile-card {
+    background: #f7f7f7;
+    padding: 40px 30px;
+    border-radius: 40px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.profile-card h3 {
+    color: #000;
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+}
+
+/* Forms & Inputs */
+.edit-input {
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.edit-input input {
+    width: 100%;
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    background: #eeeeee;
+    font-size: 1rem;
+}
+
+/* Butterfly Stats */
+.status-img {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+.stats-list {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.stats-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+    font-size: 0.95rem;
+}
+
+/* Chat Previews */
+.chat-previews {
+    margin-bottom: 20px;
+}
+
+.chat-item {
+    background: #e0e0e0;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.chat-item p { font-size: 0.9rem; font-weight: 500; }
+.chat-item span { font-size: 0.75rem; color: #666; }
+
+/* Buttons */
+.btn-green {
+    background-color: #5b7352;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: 700;
+    cursor: pointer;
+    width: fit-content;
+    margin: 10px auto 0;
+}
+
+.btn-green:hover { background-color: #4a5e43; }
+
+/* Photo Placeholder */
+.pic-placeholder {
+    width: 80px;
+    height: 80px;
+    background: #a8b5a2;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+}
+
+/* --- BASE RESET --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body.explore-page {
+    background-color: #f8f9f7;
+    overflow-x: hidden;
+}
+
+/* --- THE NAVBAR (END-TO-END) --- */
+.explore-nav {
+    width: 100%;
+    height: 80px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 2000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.nav-inner {
+    width: 100%;
+    max-width: 1400px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img { height: 40px; }
+.logo span { font-size: 1.8rem; font-weight: 700; color: #5b7352; }
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.menu a.active {
+    color: #5b7352;
+    font-weight: 700;
+}
+
+.avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #5b7352;
+    display: block;
+}
+
+.btn-signout {
+    background: #a8b5a2;
+    color: white !important;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 0.9rem !important;
+}
+
+/* --- HERO SECTION --- */
+.explore-hero {
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background: linear-gradient(to bottom, #ffffff, #e9eee7);
+    gap: 50px;
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    color: #2d3e26;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    color: #444;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.hero-gfx img {
+    width: 100%;
+    max-width: 550px;
+}
+
+/* --- FEATURES GRID --- */
+.explore-features {
+    padding: 100px 5%;
+    text-align: center;
+}
+
+.section-label {
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.card {
+    background: white;
+    padding: 50px 35px;
+    border-radius: 35px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+    transition: transform 0.3s ease;
+}
+
+.card:hover { transform: translateY(-10px); }
+
+.card h3 { margin-bottom: 15px; color: #2d3e26; }
+.card p { color: #555; line-height: 1.6; }
+
+/* --- BUTTONS --- */
+.btn-main, .btn-alt {
+    background-color: #5b7352;
+    color: white;
+    padding: 18px 40px;
+    border-radius: 40px;
+    border: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.btn-alt { background-color: #4a5e43; }
+
+/* --- EMOTION TRACKER PAGE STYLES --- */
+
+/* Specific background for the tracker page */
+.aire-dashboard-body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFF5F7; /* Soft Pink */
+    font-family: 'Georgia', serif;
+}
+
+/* Navbar (Top bar with links) */
+.navbar {
+    width: 100%;
+    background-color: #F8D7DA; /* Slightly darker pink */
+    padding: 15px 0;
+    display: flex;
+    justify-content: flex-end;
+    box-sizing: border-box;
+}
+
+.nav-links {
+    margin-right: 40px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.welcome-text {
+    color: #4A5D4E;
+    font-size: 0.9rem;
+}
+
+.logout-btn {
+    color: #4A5D4E;
+    text-decoration: underline;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* Main Content Wrapper */
+.dashboard-wrapper .content-container {
+    max-width: 900px;
+    margin: 20px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.dashboard-wrapper .butterfly {
+    width: 70px;
+    margin-bottom: 10px;
+}
+
+/* The White Rounded Card */
+.dashboard-wrapper .emotion-card {
+    background: #ffffff;
+    border-radius: 50px;
+    padding: 60px 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+}
+
+.dashboard-wrapper h1 {
+    color: #4A5D4E;
+    font-size: 2.8rem;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.dashboard-wrapper .instruction-text {
+    color: #555;
+    font-style: italic;
+    margin-bottom: 45px;
+}
+
+/* Emotions Layout */
+.dashboard-wrapper .emotions-row {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.dashboard-wrapper .emotion-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.dashboard-wrapper .emotion-button:hover {
+    transform: translateY(-5px);
+}
+
+/* The Pink Circles */
+.dashboard-wrapper .circle-icon {
+    width: 100px;
+    height: 100px;
+    background-color: #FFF5F7;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+.dashboard-wrapper .emotion-button p {
+    font-size: 0.85rem;
+    color: #333;
+    margin: 0;
+}
+
+.dashboard-wrapper .footer-prompt {
+    margin-top: 60px;
+    color: #4A5D4E;
+    font-size: 1.1rem;
+}
+/* ================= CHAT PAGE ================= */
+
+.chat-body {
+    background-color: #e9e1e5;
+    padding: 20px;
+}
+
+/* Top Navbar */
+.chat-navbar {
+    background-color: #f3eef1;
+    border-radius: 30px;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-left, .nav-right {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.circle-btn {
+    background-color: #e0e3d3;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    text-align: center;
+}
+
+.circle-btn span {
+    font-size: 10px;
+    margin-top: 4px;
+}
+
+.nav-center {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.mini-butterfly {
+    width: 35px;
+}
+
+.nav-center h2 {
+    font-family: 'Playfair Display', serif;
+    color: #4c7a60;
+    font-size: 28px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+    background-color: #e7dfe3;
+}
+
+.nav-item {
+    width: 70px;
+    height: 70px;
+    background-color: #d9decf;
+    border-radius: 50%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    color: black;
+    font-size: 10px;
+
+    flex: none; /* VERY IMPORTANT */
+}
+
+.nav-item .icon {
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+/* Chat Area */
+.chat-container {
+    background-color: #f3eef1;
+    border-radius: 30px;
+    padding: 30px;
+    margin-top: 20px;
+    height: 65vh;
+}
+
+.feeling-text {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.emotion-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.emotion {
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.stressed { background-color: #e7b5b5; }
+.sad { background-color: #c8c1e5; }
+.happy { background-color: #f5d37a; }
+.excited { background-color: #f1c6c6; }
+.scared { background-color: #e7cfa4; }
+.anxious { background-color: #bcd3db; }
+
+.bot-message {
+    background-color: #d7dccb;
+    padding: 15px 20px;
+    border-radius: 15px;
+    width: 60%;
+    font-size: 14px;
+}
+
+/* Input */
+.chat-input {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 18px;
+    border-radius: 20px;
+    border: none;
+    background-color: #e0e0e0;
+    font-size: 14px;
+}
+
+.send-btn {
+    width: 60px;
+    border-radius: 20px;
+    border: none;
+    background-color: #cfd2c2;
+    font-size: 18px;
+    cursor: pointer;
+}
+/* --- JOURNAL SPECIFIC STYLES --- */
+.aire-journal-body {
+    background-color: #FFF5F7;
+    margin: 0;
+    font-family: 'Georgia', serif;
+}
+
+.journal-wrapper { padding: 20px; }
+
+.journal-grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.journal-card {
+    background: #F1F3E9; /* Light sage green boxes */
+    padding: 30px;
+    border-radius: 25px;
+    color: #4A5D4E;
+}
+
+.italic { font-style: italic; color: #666; margin-bottom: 15px; }
+
+.photo-placeholder {
+    background: #D9D9D9;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.journal-links-column { display: flex; flex-direction: column; gap: 20px; }
+
+.clickable { cursor: pointer; transition: 0.3s; }
+.clickable:hover { background-color: #E1E8D1; transform: translateY(-5px); }
+
+/* Entries Page Specifics */
+.entries-container {
+    background: white;
+    border-radius: 40px;
+    padding: 40px;
+    min-height: 70vh;
+}
+
+.entries-layout { display: flex; justify-content: space-between; align-items: flex-start; }
+.entries-list { flex: 1; display: flex; flex-direction: column; gap: 15px; }
+
+.entry-item {
+    background: #F1F3E9;
+    padding: 20px;
+    border-radius: 20px;
+    width: 90%;
+}
+
+.entry-date { font-weight: bold; margin-bottom: 5px; }
+
+/* Add this to your style.css */
+.clickable {
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.clickable:hover {
+    transform: translateY(-5px); /* Makes the card lift up */
+    background-color: #e8ede0; /* Changes the sage green slightly */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+/* Removes default link styling so the card looks normal */
+.journal-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block; /* Makes the whole area clickable */
+}
+
+.journal-card-link:hover .journal-card {
+    background-color: #E1E8D1; /* Highlight effect on hover */
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+}
+
+/* This targets the <a> tag wrapping your card */
+.journal-card-link {
+    text-decoration: none !important; /* Removes the underline */
+    color: inherit !important;        /* Stops the text from turning blue */
+    display: block;                   /* Makes the entire area clickable */
+    outline: none;                    /* Removes the focus box when clicked */
+}
+
+/* Ensure the text inside the card stays the correct color */
+.journal-card-link section h3, 
+.journal-card-link section p {
+    text-decoration: none;
+    color: #4A5D4E; /* Your sage green text color */
+}
+
+/* 1. Fix the Blue Text & Hover Effect */
+.clickable-card {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.clickable-card h3, 
+.clickable-card p {
+    color: #4A5D4E !important; /* Forces your sage green */
+    text-decoration: none !important; /* Removes underlines */
+}
+
+.clickable-card:hover {
+    background-color: #E1E8D1;
+    transform: translateY(-5px);
+}
+
+/* 2. Fix the Lightbulb/Tree Position */
+.journal-grid-container {
+    display: flex; /* Changed from grid to flex for better control */
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.journal-links-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* --- FINAL JOURNAL FIX --- */
+
+/* This ensures the background color is forced back on */
+.journal-card {
+    background-color: #E9EDDE !important; /* The light sage background */
+    padding: 30px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    color: #4A5D4E;
+}
+
+/* Removes blue links and underlines forever */
+.journal-card h3, .journal-card p {
+    color: #4A5D4E !important;
+    text-decoration: none !important;
+}
+
+/* --- JOURNAL LAYOUT FIX --- */
+
+/* 1. The Card Background and Text Color */
+.journal-card {
+    background-color: #E9EDDE; /* The sage green from your design */
+    padding: 30px;
+    border-radius: 30px;
+    color: #4A5D4E;
+    margin-bottom: 20px;
+}
+
+/* 2. Kill the blue text and underlines */
+.journal-card h3, 
+.journal-card p {
+    color: #4A5D4E;
+    text-decoration: none;
+}
+
+/* 3. Force the Card and Bulb to stay side-by-side */
+.journal-entry-row .journal-card {
+    flex: 2; /* Card takes most of the space */
+    margin-bottom: 0; /* Prevents spacing issues in the row */
+}
+
+/* 5. Clickable effect */
+.clickable-card {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.clickable-card:hover {
+    background-color: #dce3cd;
+}
+
+/* This stops the blue/underlined text inside that card */
+.journal-card, .journal-card * {
+    text-decoration: none !important;
+    color: #4A5D4E !important;
+}
+
+/* Moves the bulb to the right side of the screen */
+img[alt="Bulb"], img[alt="Idea"] {
+    position: absolute;
+    right: 50px;       /* Adjust this to move it further right or left */
+    top: 55%;          /* Adjust this to move it up or down */
+    width: 180px;      /* Keeps the size correct */
+    display: block !important;
+}
+
+/* Ensures the main container allows for absolute positioning */
+.journal-grid-container, .journal-wrapper {
+    position: relative;
+}
+
+/* --- JOURNAL ENTRY PAGE CLEANUP --- */
+
+/* FORCES THE NAVIGATION TO BE A HORIZONTAL ROW AT THE TOP */
+.chat-header {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between; /* Pushes nav to left, hotline to right */
+    align-items: center;
+    width: 100%;
+    padding: 15px 40px;
+    background-color: #fff;
+    border-radius: 60px; /* Gives that pill shape from your picture */
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    box-sizing: border-box;
+}
+
+/* KEEPS LEFT ICONS IN A ROW */
+.nav-icons-left {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 15px; /* Space between Home, Journal, etc. */
+}
+
+/* KEEPS RIGHT ICONS IN A ROW */
+.nav-icons-right {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 15px;
+    align-items: center;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #E9EDDE; /* Sage background for icons */
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.nav-item span:first-child {
+    font-size: 24px; /* Makes the emoji bigger */
+}
+
+.chat-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Georgia', serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #4A5D4E;
+}
+
+.profile-icon {
+    background-color: #F1F3E9;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.entry-item {
+    background-color: #F1F3E9 !important; /* Sage card background */
+    border-radius: 30px;
+    padding: 30px;
+    margin-bottom: 20px;
+    width: 100%;
+    border: none;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+.entry-item p {
+    margin: 5px 0;
+    color: #4A5D4E;
+}

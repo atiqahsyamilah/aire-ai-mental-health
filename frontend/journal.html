@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Journal | Airé</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background-color: #f4f0f2;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #e7dfe3;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    color: #4a6b57;
+    font-weight: bold;
+}
+
+.nav-links a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #4a6b57;
+    font-weight: bold;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 85%;
+    margin: 40px auto;
+    display: flex;
+    gap: 30px;
+}
+
+/* LEFT COLUMN */
+.left-column {
+    flex: 1;
+}
+
+.card {
+    background-color: #dde5d7;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+/* START ENTRY BUTTON */
+.start-btn {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #4a6b57;
+    font-weight: bold;
+}
+
+/* RIGHT COLUMN */
+.right-column {
+    flex: 1;
+}
+
+.tree-image {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.tree-image img {
+    width: 200px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">Airé</div>
+    <div class="nav-links">
+        <a href="chat.html">Home</a>
+        <a href="journal.html">Journal</a>
+    </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="left-column">
+
+        <div class="card">
+            <h2>About Journal</h2>
+            <p><em>Your Private Space for Reflection</em></p>
+            <p>
+                This journal is a dedicated space designed for you to document your daily life, 
+                thoughts, and feelings. Whether you want to celebrate, vent, or simply clear your mind, 
+                this space is yours.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Start a New Entry...</h2>
+            <p><em>What's on your mind today?</em></p>
+            <p>
+                Click below to begin writing freely. There are no rules — 
+                express your current emotions or reflect on a specific event.
+            </p>
+
+            <!-- THIS LINKS TO WRITING PAGE -->
+            <a href="new-entry.html" class="start-btn">Click here to begin</a>
+        </div>
+
+        <div class="journal-entry-row">
+        <div class="journal-card clickable-box" onclick="location.href='journal-entries.html'">
+            <h3>Journal Entries</h3>
+            <p class="italic">Reflect on Your Journey</p>
+            <p>Take a moment to look back through your past entries and see how far you've come.</p>
+        </div>
+    
+</div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right-column">
+        <div class="tree-image">
+            <!-- Replace with your own tree image if needed -->
+            <img src="https://cdn-icons-png.flaticon.com/512/427/427735.png" alt="Tree">
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Entry | Airé</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background-color: #f4f0f2;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #e7dfe3;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    color: #4a6b57;
+    font-weight: bold;
+}
+
+.nav-links a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #4a6b57;
+    font-weight: bold;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 85%;
+    margin: 40px auto;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* HEADER */
+.container h2 {
+    margin-top: 0;
+}
+
+/* JOURNAL TEXT AREA */
+.journal-box {
+    background-color: #dde5d7;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 20px 0;
+}
+
+textarea {
+    width: 100%;
+    height: 180px;
+    border: none;
+    background: transparent;
+    resize: none;
+    font-size: 16px;
+    outline: none;
+}
+
+/* PHOTO SECTION */
+.photo-box {
+    width: 280px;
+    height: 160px;
+    background-color: #dde5d7;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.photo-box input {
+    display: none;
+}
+
+.photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* MESSAGE BAR */
+.message-bar {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.message-bar input {
+    flex: 1;
+    padding: 12px 18px;
+    border-radius: 25px;
+    border: none;
+    outline: none;
+}
+
+.message-bar button {
+    margin-left: 12px;
+    padding: 12px 18px;
+    border-radius: 50%;
+    border: none;
+    background-color: #cddbbf;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* BACK LINK */
+.back-link {
+    display: inline-block;
+    margin-top: 25px;
+    text-decoration: none;
+    color: #4a6b57;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">Airé</div>
+    <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="journal.html">Journal</a>
+        <a href="chat.html">Chat</a>
+    </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+    <h2>Start a New Entry</h2>
+    <p>Describe your day, emotion, or reflect...</p>
+
+    <div class="journal-box">
+        <textarea placeholder="Today was great, exhausting but great..."></textarea>
+    </div>
+
+    <!-- PHOTO UPLOAD -->
+    <label class="photo-box">
+        <span>Click to upload photo</span>
+        <input type="file" accept="image/*" onchange="previewImage(event)">
+        <img id="preview" style="display:none;">
+    </label>
+
+    <!-- MESSAGE BAR -->
+    <div class="message-bar">
+        <input type="text" placeholder="Type your message...">
+        <button>➤</button>
+    </div>
+
+    <!-- BACK LINK -->
+    <a href="journal.html" class="back-link">← Back to Journal</a>
+
+</div>
+
+<script>
+function previewImage(event) {
+    const reader = new FileReader();
+    reader.onload = function(){
+        const img = document.getElementById('preview');
+        img.src = reader.result;
+        img.style.display = "block";
+        img.previousElementSibling.style.display = "none";
+    }
+    reader.readAsDataURL(event.target.files[0]);
+}
+</script>
+
+</body>
+</html>
